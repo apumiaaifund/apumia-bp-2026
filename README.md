@@ -1,5 +1,8 @@
 # APUMIA-BP-2026 — Deterministic Business Plan, Feasibility Study & Notary Seal Sandbox
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-bp-2026)](https://m8ven.ai/mcp/apumiaaifund/apumia-bp-2026?s=readme)
+
+
 * **Live Interactive Browser Sandbox:** **https://apumiaaifund.github.io/apumia-bp-2026/**
 * **Verification Status:** `12/12 PROVEN` (`28-Digit Decimal Precision | Zero IEEE 754 float64 Drift | Notary AI SHA-256 WORM Proof`)
 
